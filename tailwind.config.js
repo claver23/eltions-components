@@ -10,9 +10,9 @@ const config = {
       colors: {
         etlions: {
           orange: '#FF8359', // Tu naranja coral (según referencia Vivius)
-          dark: '#1A1A1A',   // Gris carbón para fondos serios
+          dark: '#0F172A',   // Gris carbón para fondos serios
           light: '#FFFDF5',  // Crema suave para fondo principal
-          gray: '#2D2D2D',   // Gris secundario
+          gray: '#334155',   // Gris secundario
         }
       },
       fontFamily: {
