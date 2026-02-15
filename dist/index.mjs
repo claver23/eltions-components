@@ -1,0 +1,1 @@
+import{jsx as r}from"react/jsx-runtime";var d=({variant:t="primary",className:e,...a})=>r("button",{className:`px-4 py-2 rounded-md font-medium transition-colors ${{primary:"bg-blue-600 text-white hover:bg-blue-700",secondary:"bg-gray-200 text-gray-800 hover:bg-gray-300"}[t]} ${e}`,...a});export{d as Button};
